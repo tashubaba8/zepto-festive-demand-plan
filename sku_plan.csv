@@ -1,0 +1,21 @@
+sku_id,sku_name,category,baseline_weekly_units,category_uplift,planned_weekly_units
+1,Kaju Katli 250 g,Sweets & Mithai,966.68,1.1025,1065.8
+2,Soan Papdi 500 g,Sweets & Mithai,759.26,1.1025,837.1
+3,Gulab Jamun Tin 1 kg,Sweets & Mithai,553.88,1.1025,610.7
+4,Motichoor Ladoo 500 g,Sweets & Mithai,454.85,1.1025,501.5
+5,Almonds 500 g,Dry Fruits & Gifting,694.93,0.9597,666.9
+6,Cashew Nuts 500 g,Dry Fruits & Gifting,604.24,0.9597,579.9
+7,Assorted Dry Fruit Box 1 kg,Dry Fruits & Gifting,317.4,0.9597,304.6
+8,Pistachio 250 g,Dry Fruits & Gifting,253.95,0.9597,243.7
+9,Namkeen Mix 400 g,Snacks & Beverages,1596.5,0.6885,1099.1
+10,Potato Chips Family Pack,Snacks & Beverages,2250.62,0.6885,1549.4
+11,Cola 2 L,Snacks & Beverages,1888.18,0.6885,1299.9
+12,Roasted Makhana 100 g,Snacks & Beverages,855.05,0.6885,588.7
+13,Diya Set (12 pcs),Pooja & Decor,378.76,1.3801,522.7
+14,Rangoli Colour Pack,Pooja & Decor,235.65,1.3801,325.2
+15,Pooja Thali Set,Pooja & Decor,170.14,1.3801,234.8
+16,LED Fairy Lights 10 m,Pooja & Decor,302.88,1.3801,418.0
+17,Incense Sticks (6 packs),Pooja & Decor,959.69,1.3801,1324.5
+18,Toran Door Hanging,Pooja & Decor,139.54,1.3801,192.6
+19,Ghee 1 L,Sweets & Mithai,1199.4,1.1025,1322.4
+20,Dates 500 g,Dry Fruits & Gifting,755.19,0.9597,724.7

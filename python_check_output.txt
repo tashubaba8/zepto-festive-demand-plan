@@ -1,0 +1,18 @@
+ZEPTO FESTIVE DEMAND CROSS-CHECK
+--------------------------------
+SKUs: 21
+Calendar weeks: 92
+Weekly sales rows: 1760
+Committed orders: 20
+
+STOCKOUT INCIDENCE
+('Festive', 80, 18, 22.5)
+('Regular', 1680, 101, 6.01)
+
+FESTIVE CATEGORY UNITS
+('Dry Fruits & Gifting', 20159)
+('Pooja & Decor', 24143)
+('Snacks & Beverages', 36297)
+('Sweets & Mithai', 34699)
+
+Cross-check completed.
